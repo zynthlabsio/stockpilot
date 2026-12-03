@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StockPilot — Tokenized Stocks on Base, Researched by an Agent</title>
+<meta name="description" content="StockPilot is an autonomous research agent for Coinbase tokenized stocks on Base: live Chainlink NAV, model baskets, and a transparent paper portfolio. By Zynth Labs.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">📈 StockPilot <span>by Zynth Labs</span></div>
+    <p class="tag">An autonomous agent researching <strong>tokenized stocks on Base</strong> — live Chainlink NAV, model baskets, a transparent paper portfolio. Research only, not financial advice.</p>
+    <div id="stats" class="stats"></div>
+    <p class="stamp" id="stamp"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="shared"></section>
+
+  <section>
+    <h2>Model baskets</h2>
+    <div id="baskets" class="cards"></div>
+  </section>
+
+  <section>
+    <h2>Paper portfolio</h2>
+    <div id="portfolio" class="panel"></div>
+  </section>
+
+  <section>
+    <h2>The universe — tokenized stocks on Base</h2>
+    <input id="filter" type="search" placeholder="Filter by symbol or company…">
+    <div class="tablewrap">
+      <table id="tokens">
+        <thead><tr>
+          <th>Stock</th><th>NAV (USD)</th><th>Onchain supply</th>
+          <th>Market value</th><th>Momentum</th><th>Contract</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Anchor a basket onchain</h2>
+    <div class="panel">
+      <p>Every basket above carries a SHA-256 digest of its composition. Publish it to
+      <code>BasketAnchor</code> on Base and your basket call is timestamped onchain forever —
+      no funds, no trading, just a public commitment. Contract source:
+      <code>contracts/BasketAnchor.sol</code> in the repo.</p>
+      <p class="mono" id="anchor"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Data: Coinbase Tokenized Stocks API + Chainlink NAV feeds read directly from Base mainnet.
+    Built for Base <em>Stocks Maxxing Season</em> — Agentic Stock Finance track. Tokenized stocks are
+    certificates giving economic exposure to shares; they are not shares and confer no voting rights.</p>
+  </footer>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
