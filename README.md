@@ -65,3 +65,11 @@ Data sources: Coinbase Tokenized Stocks API
 (https://api.coinbase.com/v1/tokenized-stocks) and Chainlink NAV feeds on
 Base mainnet. Heritage: basket construction discipline from Zynth Labs'
 make.fun "Basket Ride" xStocks entry.
+
+## On-chain footprint (Base Sepolia testnet)
+
+BasketAnchor is deployed and live on Base Sepolia (testnet only — no mainnet funds):
+
+- Contract: [0x126AF9585953004cbB9c5a0B37FC5616DD5F3B43](https://sepolia.basescan.org/address/0x126AF9585953004cbB9c5a0B37FC5616DD5F3B43)
+- Deploy tx: [0xaf2af7f8742f416e352160346fe0c29c8740e93427d437b89ea4ad6539e49cd3](https://sepolia.basescan.org/tx/0xaf2af7f8742f416e352160346fe0c29c8740e93427d437b89ea4ad6539e49cd3)
+- First basket published: Momentum Basket, digest `b33b4efe9439e979277f8c02d614ffb558b066ceba9c020cb41114e47e9fede9` (100 tokens scanned, 7 priced, combined onchain market value $31,607,885 at publish time), via publishBasket tx [0xc25ba4d88f89937c4cf0407c1daffec024462197fd10ffae92499d001c9ae3fb](https://sepolia.basescan.org/tx/0xc25ba4d88f89937c4cf0407c1daffec024462197fd10ffae92499d001c9ae3fb). Read-back verified onchain: `publisherOf` returns our publisher address and `totalPublished = 1`.
