@@ -1,11 +1,11 @@
-# StockPilot digest — 2026-12-03 06:04 UTC
+# StockPilot digest — 2026-12-11 02:58 UTC
 
-Universe: 100 tokenized stocks on Base, 7 priced via Chainlink NAV. Combined onchain market value: $32,450,006.
+Universe: 100 tokenized stocks on Base, 7 priced via Chainlink NAV. Combined onchain market value: $32,459,467.
 
-Top momentum: SNDKc +0.0%, GOOGLc +0.0%, TSLAc +0.0%
-Momentum Basket: SNDKc 20%, GOOGLc 20%, TSLAc 20%, MSTRc 20%, ANTc 20%
-Paper portfolio (Momentum Basket, started $10,000): now $10,000.00 (+0.00%).
+Top momentum: ANTc -0.2%, CRCLc -6.4%, GOOGLc -7.5%
+Momentum Basket: ANTc 20%, CRCLc 20%, GOOGLc 20%, SNDKc 20%, INTCc 20%
+Paper portfolio (Momentum Basket, started $10,000): now $8,895.72 (-11.04%).
 
-Basket digest (SHA-256, anchorable onchain via BasketAnchor): 8f763832426f91005f7050f5b33ddad8fa220dd8152ef1bc1468dc3cf8975920
+Basket digest (SHA-256, anchorable onchain via BasketAnchor): 8cc68a84521d63437f2c50e4996717b32c1f32046b8b5b3178a9fe6d920c2227
 
 Research only — not financial advice. Data: Coinbase Tokenized Stocks API + Chainlink feeds on Base.
